@@ -1,0 +1,14 @@
+[
+  {
+    "name": "갤럭시 S24 울트라",
+    "price": 1590000,
+    "description": "6.8인치 AMOLED, 200MP 카메라, S펜 포함",
+    "image": "assets/img/sample_product.jpg"
+  },
+  {
+    "name": "아이폰 15 프로",
+    "price": 1550000,
+    "description": "A17 칩셋, 티타늄 바디, 120Hz ProMotion",
+    "image": "assets/img/sample_product.jpg"
+  }
+]
